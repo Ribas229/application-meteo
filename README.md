@@ -1,16 +1,28 @@
-# React + Vite
+# Application Météo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application météo en temps réel avec recherche de ville et interface dynamique.
 
-Currently, two official plugins are available:
+## 🔗 Démo live
+[Voir le projet en ligne](https://application-meteo-nu.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## les Technologies utilisées
+- React
+- Vite
+- Tailwind CSS
+- OpenWeatherMap API
 
-## React Compiler
+## Voici les Concepts React que j'ai appris
+- fetch avec async/await pour appeler une API externe
+- Gestion des 3 états d'un appel API : chargement, succès, erreur
+- Variables d'environnement avec Vite (VITE_)
+- useEffect au montage pour chargement initial
+  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Variables d'environnement
+Créez un fichier `.env` à la racine avec : VITE_CLE_METEO=votre_cle_openweathermap 
 
-## Expanding the ESLint configuration
+## Pour lancer le projet localement taper : 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. bash
+2. npm install
+3. npm run dev
